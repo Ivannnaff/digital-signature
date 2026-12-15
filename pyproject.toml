@@ -1,0 +1,22 @@
+[project]
+name = "digital-signature"
+version = "0.1.0"
+description = "Portal verifikasi dokumen & sertifikat digital (Mini-CA)"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography",
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "jinja2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

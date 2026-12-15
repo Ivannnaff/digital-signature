@@ -1,0 +1,9 @@
+.venv/
+keys/
+certs/
+*.pem
+*.key
+*.sig
+__pycache__/
+*.pyc
+.pytest_cache/
